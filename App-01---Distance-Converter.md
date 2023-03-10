@@ -70,12 +70,12 @@ For the advanced features there should be 6 unit tests and the screen shot below
 ### Valid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Miles to Feet | miles = 2.0 | 10560 |  |ok |
-| 02 | Feet to Miles | feet = 10560 | 2.0 |  |ok |
-| 03 | Miles to Metres | metres = 2.0 | 3218.69 |  |ok |
-| 04 | Metres to Miles | metres = 3218.69 | 2.0 |  |ok |
-| 05 | Metres to Feet | metres = 2.0 | 6.56168 |  |ok |
-| 06 | Feet to Metres | feet = 6.56168 | 2.0 |  |ok |
+| 01 | Miles to Feet | miles = 2.0 | 10560 | 10560 |ok |
+| 02 | Feet to Miles | feet = 10560 | 2.0 |2.0  |ok |
+| 03 | Miles to Metres | metres = 2.0 | 3218.69 | 3218.69 |ok |
+| 04 | Metres to Miles | metres = 3218.69 | 2.0 | 2.0   |ok |
+| 05 | Metres to Feet | metres = 2.0 | 6.56168 | 6.56168 |ok |
+| 06 | Feet to Metres | feet = 6.56168 | 2.0 | 6.56168 |ok |
 
 ### Invalid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
@@ -86,8 +86,5 @@ For the advanced features there should be 6 unit tests and the screen shot below
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. modern features like invalid choice can be added 
+2. More distance conversion can be made like metres to kilometres
