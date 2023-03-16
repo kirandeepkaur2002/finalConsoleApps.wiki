@@ -81,8 +81,8 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. program is not showing any error and and prompt the user to input his weight and height details. 
+2. it is also showing a health advice to user.
+3. But it is not calculating the BMI despite having the code for it.
+4. two options can be made in future between Metric and Emperial units.
+5. the code for choosing between two apps , also not working.
