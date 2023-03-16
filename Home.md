@@ -6,6 +6,6 @@ I always had interest in the electrical devices like laptops, computers and Ipad
 ## CO453 Lesson : Thursday 9;00 Nick
 1. [App01: Distance Converter](https://github.com/kirandeepkaur2002/finalConsoleApps/wiki/App-01---Distance-Converter)   
 2. [App02: BMI Calculator](https://github.com/kirandeepkaur2002/finalConsoleApps/wiki/BMI-Calculator)   
-3. [App03: Student Marks]()   
+3. [App03: Student Marks](https://github.com/kirandeepkaur2002/finalConsoleApps/wiki/App-03-Student-Marks)   
 4. [App04: Social Network]()
 5. [App05: RPS Game]()
