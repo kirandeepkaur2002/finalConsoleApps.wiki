@@ -25,7 +25,8 @@ The first version of this application will allow a tutor to enter a single mark 
 | 0-39 | F | Fail |
 ## Design
 ### UML: Use Case Diagram
-*to be inserted by the student*
+![Hotel Reservation System Use Case Model](https://user-images.githubusercontent.com/115543802/225893000-4ccff25d-f567-4f6f-bca8-c777d544e584.png)
+
 ### UML: Class Diagram 
 *to be inserted by the student*
 ## Testing
